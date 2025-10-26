@@ -11,7 +11,7 @@ question_1 ={
        }
 }
 
-answer_1 = input('Your answer for question 1 ')
+answer_1 = input('Your answer for question 1 is ')
 if answer_1 == 'C':
     print('correct answer')
 
@@ -29,9 +29,27 @@ question_2 = {
     }
 }
 
-answer_2 = input('Your answer for question 2 ')
+answer_2 = input('Your answer for question 2 is ')
 if answer_2 == 'A':
     print('correct, you know ball')
 
 else:
     print('wabon paaa!!!!')
+
+question_3 ={
+    'question': 'what is the log of 1?',
+    'answers': {
+        'A': 10,
+        'B': 0,
+        'C': 1,
+        'D': 100,
+        'E': 'None of the above'
+    }
+}
+
+answer_3 = input('Your answer for question 3 is ')
+if answer_3 == 'B':
+    print('you are right, keep it up!')
+
+else:
+    print('wrong, try better next time!')
